@@ -1,458 +1,295 @@
 <!DOCTYPE html>
-<html lang="en-us">
-  <head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Tanvir Ahmed">
+  <meta name="description" content="Tanvir Ahmed, Researcher at the Artificial Intelligence (AI) Lab, Fujitsu Limited, Toronto, Canada">
+  <link rel="canonical" href="https://tanvir-a.github.io/">
+  <title>Tanvir Ahmed | Fujitsu Limited</title>
+  <style>
+    :root { --text:#1a1a1a; --muted:#5f5f5f; --accent:#004499; --line:#e6e6e6; --award:#c92a2a; --sidebar:280px; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #fff; color: var(--text); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    .sidebar { position: fixed; inset: 0 auto 0 0; width: var(--sidebar); padding: 1.4rem 1.2rem; border-right: 1px solid var(--line); overflow-y: auto; display: flex; flex-direction: column; }
+    .profile-img { display: block; width: 128px; height: 128px; border-radius: 50%; border: 1px solid #ddd; margin-bottom: .9rem; }
+    h1 { font-size: 1.4rem; line-height: 1.15; margin: 0 0 .25rem; }
+    .affiliation { color: var(--muted); margin-bottom: 1rem; }
+    .sidebar ul, .pub-list { list-style: none; margin: 0; padding: 0; }
+    .contact a { display: flex; align-items: center; gap: .55rem; padding: .16rem 0; overflow-wrap: anywhere; }
+    .contact svg { flex: none; width: 15px; height: 15px; fill: var(--accent); }
+    .toc-label, h2 { color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .toc-label { margin: 1.3rem 0 .4rem; }
+    .toc a { display: block; padding: .14rem 0; }
+    .toc ul { padding-left: .8rem; font-size: .92em; color: var(--muted); }
+    .copyright { margin-top: auto; padding-top: 1.2rem; font-size: .82rem; color: var(--muted); }
+    main { margin-left: var(--sidebar); max-width: 1060px; padding: 1.4rem 3rem 3rem; }
+    h2 { border-bottom: 1px solid var(--line); padding-bottom: .25rem; margin: 1.6rem 0 .6rem; }
+    section:first-child h2 { margin-top: 0; }
+    h3 { color: var(--accent); font-size: .98rem; margin: 1.1rem 0 .4rem; }
+    section, h3 { scroll-margin-top: 1rem; }
+    .bio p { margin: 0 0 .6rem; line-height: 1.5; }
+    .interests { margin: 0; padding-left: 1.2rem; }
+    .interests li { margin-bottom: .25rem; }
+    .cv-item { margin-bottom: .45rem; }
+    .cv-role, .pub-title { font-weight: 700; }
+    .cv-inst, .cv-date, .pub-meta { color: var(--muted); }
+    .cv-date { font-size: .92em; white-space: nowrap; }
+    .pub-item { margin-bottom: .7rem; }
+    .pub-meta strong { color: var(--text); }
+    .pub-award { color: var(--award); font-weight: 600; font-size: .93em; }
+    .tag { font-size: .8em; font-weight: 700; padding: 1px 7px; margin-left: 3px; border-radius: 4px; background: #e7f5ff; color: #1864ab; border: 1px solid #a5d8ff; white-space: nowrap; }
+    @media (max-width: 900px) {
+      .sidebar { position: static; width: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+      main { margin-left: 0; padding: 1.2rem 1.2rem 2rem; }
+    }
+    @media print { .toc-label, .toc { display: none; } .sidebar { position: static; width: auto; border: 0; } main { margin: 0; } }
+  </style>
+</head>
+<body>
+  <nav class="sidebar">
+    <img src="image/tanvir.png" alt="Tanvir Ahmed" class="profile-img">
+    <h1>Tanvir Ahmed</h1>
+    <div class="affiliation">Researcher<br>Artificial Intelligence (AI) Lab<br>Fujitsu Limited</div>
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="theme" content="hugo-academic">
-    <meta name="generator" content="Hugo 0.40.1" />
-    <meta name="author" content="Tanvir">
-    <meta name="description" content="Researcher at Tokyo Institute of Technology">
+    <ul class="contact">
+      <li><a href="mailto:tanvira@ieee.org"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a1 1 0 0 1 1 1v.6l-11 6.9L1 5.600V5a1 1 0 0 1 1-1zm-1 4v11a1 1 0 0 0 1 1h20a1 1 0 0 0 1-1V8l-11 6.900z"/></svg>tanvira@ieee.org</a></li>
+      <li><a href="https://github.com/tanvir-a" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.800 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.040-.015-2.040-3.338.724-4.042-1.610-4.042-1.610C4.422 18.070 3.633 17.700 3.633 17.700c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.070 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.930 0-1.310.465-2.380 1.235-3.220-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.300 1.230.96-.267 1.980-.399 3-.405 1.020.006 2.040.138 3 .405 2.280-1.552 3.285-1.230 3.285-1.230.645 1.653.24 2.873.12 3.176.765.840 1.230 1.910 1.230 3.220 0 4.610-2.805 5.625-5.475 5.920.42.360.81 1.096.81 2.220 0 1.606-.015 2.896-.015 3.286 0 .315.21.690.825.570C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></li>
+      <li><a href="https://scholar.google.com/citations?user=VREey50AAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a></li>
+      <li><a href="https://www.linkedin.com/in/tanvir-ahmed-062b5334" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.850 3.370-1.850 3.601 0 4.267 2.370 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.200 24 24 23.227 24 22.271V1.729C24 .774 23.200 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
+    </ul>
 
-    <link rel="stylesheet" href="./css/highlight.min.css">
+    <div class="toc-label">Contents</div>
+    <ul class="toc">
+      <li><a href="#bio">Bio</a></li>
+      <li><a href="#interests">Research Interests</a></li>
+      <li><a href="#employment">Employment</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#publications">Publications</a>
+        <ul>
+          <li><a href="#conferences">Conference Papers</a></li>
+          <li><a href="#journals">Journal Articles</a></li>
+          <li><a href="#patents">Patents</a></li>
+        </ul>
+      </li>
+    </ul>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha512-6MXa8B6uaO18Hid6blRMetEIoPqHf7Ux1tnyIQdpt9qI5OACx7C+O3IVTr98vwGnlcg0LOLa02i9Y1HpVhlfiw==" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.0/css/academicons.min.css" integrity="sha512-GGGNUPDhnG8LEAEDsjqYIQns+Gu8RBs4j5XGlxl7UfRaZBhCCm5jenJkeJL8uPuOXGqgl8/H1gjlWQDRjd3cUQ==" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw==" crossorigin="anonymous">
+    <div class="copyright">&copy; Tanvir Ahmed</div>
+  </nav>
 
+  <main>
+    <section id="bio" class="bio">
+      <h2>Bio</h2>
+      <p>I am a researcher at the Artificial Intelligence (AI) Lab of Fujitsu Limited in Toronto, Canada, where I work on hardware accelerators for large language model (LLM) inference.</p>
+      <p>Over the past decade, I have worked across industry and academia in Japan and Canada, including Huawei Technologies Canada, Tokyo Institute of Technology, EdgeCortix, Preferred Networks, and Fujitsu Laboratories.</p>
+    </section>
 
-    <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather%7CRoboto+Mono">
-    <link rel="stylesheet" href="./css/hugo-academic.css">
-    <style>
-      .pub-list li { margin-bottom: 1em; }
-      .pub-authors { font-size: 85%; }
-      .pub-title { font-weight: bold; }
-      .pub-venue { font-style: italic; }
-      .pub-award { color: #c0392b; font-weight: bold; font-size: 85%; }
-    </style>
+    <section id="interests">
+      <h2>Research Interests</h2>
+      <ul class="interests">
+        <li>Domain-specific accelerators (e.g., machine learning)</li>
+        <li>Reconfigurable architectures (FPGA and CGRA)</li>
+        <li>Hardware/software co-design</li>
+        <li>Machine learning for compiler and EDA optimization</li>
+      </ul>
+    </section>
 
-
-    <script>
-      window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-      ga('create', 'UA-102911761-1', 'auto');
-      ga('require', 'eventTracker');
-      ga('require', 'outboundLinkTracker');
-      ga('require', 'urlChangeTracker');
-      ga('send', 'pageview');
-    </script>
-    <script async src="//www.google-analytics.com/analytics.js"></script>
-
-    <script async src="https://cdnjs.cloudflare.com/ajax/libs/autotrack/2.4.1/autotrack.js" integrity="sha512-HUmooslVKj4m6OBu0OgzjXXr+QuFYy/k7eLI5jdeEy/F4RSgMn6XRWRGkFi5IFaFgy7uFTkegp3Z0XnJf3Jq+g==" crossorigin="anonymous"></script>
-    <!--
-    -->
-
-
-    <!--
-    <link rel="alternate" href="https://nitish2112.github.io/index.xml" type="application/rss+xml" title="Tanvir Ahmed">
-    <link rel="feed" href="https://nitish2112.github.io/index.xml" type="application/rss+xml" title="Tanvir Ahmed">
-
-    <link rel="icon" type="image/png" href="./img/icon.png">
-    <link rel="apple-touch-icon" type="image/png" href="./img/apple-touch-icon.png">
-
-    <link rel="canonical" href="https://tanvir-a.github.io/">
-
-    -->
-
-
-    <title>Tanvir Ahmed</title>
-
-  </head>
-  <body id="top" data-spy="scroll" data-target="#navbar-main" data-offset="71">
-
-    <nav class="navbar navbar-default navbar-fixed-top" id="navbar-main">
-      <div class="container">
-
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
-                                                                data-target=".navbar-collapse" aria-expanded="false">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="./">Tanvir Ahmed</a>
-        </div>
-
-        <div class="collapse navbar-collapse">
-          <ul class="nav navbar-nav navbar-right">
-            <li class="nav-item">
-              <a href="./#about" data-target="#about">
-                <span>Home</span>
-              </a>
-            </li>
-
-            <li class="nav-item">
-              <a href="./#publications" data-target="#publications">
-                <span>Publications</span>
-              </a>
-            </li>
-
-            <li class="nav-item">
-              <a href="./#patents" data-target="#patents">
-                <span>Patents</span>
-              </a>
-            </li>
-
-            <li class="nav-item">
-              <a href="./cv/">
-                <span>CV</span>
-              </a>
-            </li>
-
-            <li class="nav-item">
-              <a href="./#contact" data-target="#contact">
-                <span>Contact</span>
-              </a>
-            </li>
-
-          </ul>
-        </div>
+    <section id="employment">
+      <h2>Employment</h2>
+      <div class="cv-item">
+        <span class="cv-role">Researcher</span><span class="cv-inst">, Artificial Intelligence (AI) Lab, Fujitsu Limited, Toronto, Canada</span> <span class="cv-date">(Sep 2025&ndash;present)</span>
       </div>
-    </nav>
-
-    <span id="homepage" style="display: none"></span>
-    <section id="about" class="home-section">
-      <div class="container">
-        <div class="row" itemprop="author" itemscope itemtype="http://schema.org/Person" itemref="person-email">
-          <div class="col-xs-10 col-md-3">
-            <div id="profile">
-
-              <div class="portrait" style="background-image: url('https://tanvir-a.github.io/image/tanvir.png');"></div>
-              <meta itemprop="image" content="https://tanvir-a.github.io/image/tanvir.png">
-
-              <div class="portrait-title">
-                <h2 itemprop="name">Tanvir Ahmed</h2>
-                <h3 itemprop="jobTitle">Researcher at Artificial Intelligence (AI) Lab</h3>
-                <h3 itemprop="worksFor" itemscope itemtype="http://schema.org/Organization">
-                  <span itemprop="name">Fujitsu Limited</span>
-                </h3>
-              </div>
-
-              <link itemprop="url" href="https://tanvir-a.github.io/">
-              <ul class="social-icon" aria-hidden="true">
-
-                <li>
-                  <a itemprop="sameAs" href="mailto:tanvira@ieee.org" target="_blank">
-                    <i class="fa fa-envelope big-icon"></i>
-                  </a>
-                </li>
-                <li>
-                  <a itemprop="sameAs" href="//www.linkedin.com/in/tanvir-ahmed-062b5334" target="_blank">
-                    <i class="fa fa-linkedin big-icon"></i>
-                  </a>
-                </li>
-                <li>
-                  <a itemprop="sameAs" href="//twitter.com/tanh449" target="_blank">
-                    <i class="fa fa-twitter big-icon"></i>
-                  </a>
-                </li>
-
-                <li>
-                  <a itemprop="sameAs" href="https://scholar.google.com/citations?user=VREey50AAAAJ&hl=en" target="_blank">
-                    <i class="ai ai-google-scholar big-icon"></i>
-                  </a>
-                </li>
-
-                <li>
-                  <a itemprop="sameAs" href="//github.com/tanvir-a" target="_blank">
-                    <i class="fa fa-github big-icon"></i>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-xs-10 col-md-9" itemprop="description">
-            <h1 id="biography">Biography</h1>
-            <p>
-            I am a researcher at the Artificial Intelligence (AI) Lab of Fujitsu Limited in Toronto, Canada, where I work on hardware accelerators for large language model (LLM) inference. My research interests span the broad aspects of computer architecture, focusing on high performance, energy efficiency, and reliability of domain-specific accelerators, reconfigurable architectures (FPGA and CGRA), and general-purpose processors. I am also interested in machine learning for compiler and EDA optimization.
-            </p>
-            <p>
-            Over the past decade, I have worked across industry and academia in Japan and Canada, including Huawei Technologies Canada, Tokyo Institute of Technology, EdgeCortix, Preferred Networks, and Fujitsu Laboratories.
-            </p>
-            <p>
-            <a href="./cv/"><i class="fa fa-file-text-o"></i> My Resume/CV</a>
-            </p>
-
-            <div class="row">
-              <div class="col-sm-6">
-                <h3>Interests</h3>
-                <ul class="ul-interests">
-                  <li>Domain specific accelerator (e.g., machine learning)</li>
-                  <li>Reconfigurable architecture (FPGA and CGRA)</li>
-                  <li>Hardware software co-design</li>
-                  <li>Machine learning for compiler and EDA optimization</li>
-                </ul>
-              </div>
-
-              <div class="col-sm-6">
-                <h3>Education</h3>
-                <ul class="ul-edu fa-ul">
-                  <li>
-                    <i class="fa-li fa fa-graduation-cap"></i>
-                    <div class="description">
-                      <p class="course">PhD in Information Science, 2014</p>
-                      <p class="institution">Nara Institute of Science and Technology</p>
-                    </div>
-                  </li>
-                  <li>
-                    <i class="fa-li fa fa-graduation-cap"></i>
-                    <div class="description">
-                      <p class="course">M.Sc. in Electrical Engineering, 2011</p>
-                      <p class="institution">Link&#246;ping University</p>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
+      <div class="cv-item">
+        <span class="cv-role">Senior CPU Design Engineer</span><span class="cv-inst">, IC Design Lab, Huawei Technologies Canada Co., Ltd., Ottawa, Canada</span> <span class="cv-date">(Jun 2023&ndash;May 2025)</span>
+      </div>
+      <div class="cv-item">
+        <span class="cv-role">Researcher</span><span class="cv-inst">, Dept. of Information &amp; Communication Engineering, Tokyo Institute of Technology, Japan</span> <span class="cv-date">(May 2022&ndash;May 2023)</span>
+      </div>
+      <div class="cv-item">
+        <span class="cv-role">Senior Researcher</span><span class="cv-inst">, EdgeCortix Inc., Tokyo, Japan</span> <span class="cv-date">(Aug 2021&ndash;Apr 2022)</span>
+      </div>
+      <div class="cv-item">
+        <span class="cv-role">Researcher</span><span class="cv-inst">, Preferred Networks Inc., Tokyo, Japan</span> <span class="cv-date">(Apr 2018&ndash;Aug 2021)</span>
+      </div>
+      <div class="cv-item">
+        <span class="cv-role">Researcher</span><span class="cv-inst">, Computer Systems Laboratory, Fujitsu Laboratories Ltd., Kanagawa, Japan</span> <span class="cv-date">(Jun 2016&ndash;Feb 2018)</span>
+      </div>
+      <div class="cv-item">
+        <span class="cv-role">Researcher</span><span class="cv-inst">, Dept. of Communications &amp; Computer Engineering, Tokyo Institute of Technology, Japan</span> <span class="cv-date">(Apr 2014&ndash;May 2016)</span>
       </div>
     </section>
 
-
-
-
-    <section id="publications" class="home-section">
-      <div class="container">
-
-        <div class="row">
-          <div class="col-xs-10 col-md-3 section-heading">
-            <h1>Recent Publications</h1>
-            <p class="view-all">
-            <a href="./publication/">
-              More Publications
-              <i class="fa fa-angle-double-right"></i>
-            </a>
-            </p>
-          </div>
-          <div class="col-xs-10 col-md-9">
-
-            <div class="pub-list-item" itemscope itemtype="http://schema.org/CreativeWork">
-              <div class="row">
-                <div class="col-md-12">
-
-                  <ul class="fa-ul pub-list">
-
-              <li itemscope itemtype="http://schema.org/ScholarlyArticle">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors"><u>T. Ahmed</u>, A. Nguyen,  and J. Anderson</span><br>
-                <span class="pub-title" itemprop="name">Towards Physically Accurate CGRA Mapping Beyond HPWL Estimation</span>,
-                <span class="pub-venue" itemprop="isPartOf">30th Designe Automation and Test in Europe (DATE)</span>, pp. XXX&ndash;YYY, Dresden, Germany.
-                <time itemprop="datePublished" datetime="2026-12">March, 2027</time>
-                <span class="pub-award">(Accepted)</span>
-              </li>
-
-              <li itemscope itemtype="http://schema.org/ScholarlyArticle">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors">A. Sondhi, A. Xu, R. Pereira, G. Norman, A. Nguyen, <u>T. Ahmed</u>, and J. Anderson</span><br>
-                <span class="pub-title" itemprop="name">Comparative FPGA Hardware Design of Kolmogorov&ndash;Arnold Networks: B-Spline vs. Chebyshev vs. Fourier Models</span>,
-                <span class="pub-venue" itemprop="isPartOf">International Conference on Field Programmable Technology (FPT)</span>, pp. XXX&ndash;YYY, Honolulu, HI.
-                <time itemprop="datePublished" datetime="2026-12">December, 2026</time>
-                <span class="pub-award">(Best Paper Candidate)</span>
-              </li>
-
-              <li itemscope itemtype="http://schema.org/ScholarlyArticle">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors">Z. Liu, X. Wang, A. Nguyen, <u>T. Ahmed</u>, Y. Tamiya, T. Yoshikawa, and J. Anderson</span><br>
-                <span class="pub-title" itemprop="name">PE-FUSION: Multi-Function Efficient Reconfigurable Processing Elements for CGRAs</span>,
-                <span class="pub-venue" itemprop="isPartOf">39th IEEE International System-on-Chip Conference (SOCC)</span>, pp. XXX&ndash;YYY, Heidelberg, Germany.
-                <time itemprop="datePublished" datetime="2026-09">September, 2026</time>
-              </li>
-
-              <li itemscope itemtype="http://schema.org/ScholarlyArticle">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors">J. Ha, K. Ganeshan, A. Nguyen, <u>T. Ahmed</u>, and A. Moshovos</span><br>
-                <span class="pub-title" itemprop="name">Characterizing Self-Speculative Decoding Approaches for Accelerating LLMs</span>,
-                <span class="pub-venue" itemprop="isPartOf">Resource-Adaptive Foundation Model Inference (AdaptFM), Co-located with ICML</span>, pp. 1&ndash;27, Seoul, South Korea.
-                <time itemprop="datePublished" datetime="2026-07">July, 2026</time>
-              </li>
-
-              <li itemscope itemtype="http://schema.org/ScholarlyArticle">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors">R. Ide, <u>T. Ahmed</u>, B. Adhi, S. Kawai, O. Bhilare, and J. Anderson</span><br>
-                <span class="pub-title" itemprop="name">Hardware Sharing for Area Optimization of Floating-Point ALUs</span>,
-                <span class="pub-venue" itemprop="isPartOf">16th International Symposium on Highly-Efficient Accelerators and Reconfigurable Technologies (HEART)</span>, pp. 77&ndash;85, Heidelberg, Germany.
-                <time itemprop="datePublished" datetime="2026-06">June, 2026</time>
-                <span class="pub-award">(Best Paper)</span>
-              </li>
-
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
+    <section id="education">
+      <h2>Education</h2>
+      <div class="cv-item">
+        <span class="cv-role">PhD in Information Science</span><span class="cv-inst">, Nara Institute of Science and Technology, Japan</span> <span class="cv-date">(2014)</span>
+      </div>
+      <div class="cv-item">
+        <span class="cv-role">M.Sc. in Electrical Engineering</span><span class="cv-inst">, Link&ouml;ping University, Sweden</span> <span class="cv-date">(2011)</span>
       </div>
     </section>
 
-
-
-    <section id="patents" class="home-section">
-      <div class="container">
-
-        <div class="row">
-          <div class="col-xs-10 col-md-3 section-heading">
-            <h1>Patents</h1>
-          </div>
-          <div class="col-xs-10 col-md-9">
-
-            <div class="pub-list-item" itemscope itemtype="http://schema.org/CreativeWork">
-              <div class="row">
-                <div class="col-md-12">
-
-                  <ul class="fa-ul pub-list">
-
-              <li itemscope itemtype="http://schema.org/CreativeWork">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors">N. Nez, O. Khavin, <u>T. Ahmed</u>, J. Hutmann, and S. Dasgupta</span><br>
-                <span class="pub-title" itemprop="name">Neural Network Hardware Accelerator Data Parallelism</span>,
-                <span class="pub-venue" itemprop="identifier">US20230252275A1</span>.
-              </li>
-
-              <li itemscope itemtype="http://schema.org/CreativeWork">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors"><u>T. Ahmed</u></span><br>
-                <span class="pub-title" itemprop="name">Optimization Apparatus and Method for Controlling Thereof</span>,
-                <span class="pub-venue" itemprop="identifier">US11481618B2</span>.
-              </li>
-
-              <li itemscope itemtype="http://schema.org/CreativeWork">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors"><u>T. Ahmed</u></span><br>
-                <span class="pub-title" itemprop="name">Data Compression Method, Data Compression Apparatus, Data Decompression Method, Data Decompression Apparatus and Data Storage System</span>,
-                <span class="pub-venue" itemprop="identifier">US11387844B2</span>.
-              </li>
-
-              <li itemscope itemtype="http://schema.org/CreativeWork">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors"><u>T. Ahmed</u></span><br>
-                <span class="pub-title" itemprop="name">Processor with Processing Cores Each Including Arithmetic Unit Array</span>,
-                <span class="pub-venue" itemprop="identifier">US11119765B2</span>.
-              </li>
-
-              <li itemscope itemtype="http://schema.org/CreativeWork">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors"><u>T. Ahmed</u></span><br>
-                <span class="pub-title" itemprop="name">Optimization Apparatus and Method for Controlling Thereof</span>,
-                <span class="pub-venue" itemprop="identifier">JP7014963B2</span>.
-              </li>
-
-              <li itemscope itemtype="http://schema.org/CreativeWork">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors">R. Zhao, B. Vogel, and <u>T. Ahmed</u></span><br>
-                <span class="pub-title" itemprop="name">Method and Apparatus for Training Neural Network</span>,
-                <span class="pub-venue" itemprop="identifier">US Provisional App. 62/925321</span>.
-              </li>
-
-              <li itemscope itemtype="http://schema.org/CreativeWork">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors"><u>T. Ahmed</u> and K. Namura</span><br>
-                <span class="pub-title" itemprop="name">Semiconductor Device and Circuit Layout Method</span>,
-                <span class="pub-venue" itemprop="identifier">JP Patent App. 2020-045750</span>.
-              </li>
-
-              <li itemscope itemtype="http://schema.org/CreativeWork">
-                <i class="fa-li fa fa-file-text-o" aria-hidden="true"></i>
-                <span class="pub-authors"><u>T. Ahmed</u></span><br>
-                <span class="pub-title" itemprop="name">Processor and Control Method for Processor</span>,
-                <span class="pub-venue" itemprop="identifier">JP2020077298A &amp; US20200150958A1</span>.
-              </li>
-
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
+    <section id="awards">
+      <h2>Awards</h2>
+      <div class="cv-item">
+        <span class="cv-role">Best Paper Candidate</span><span class="cv-inst">, International Conference on Field Programmable Technology (FPT)</span> <span class="cv-date">(2026)</span>
+        <div class="cv-desc">Sondhi et al., Comparative FPGA Hardware Design of Kolmogorov&ndash;Arnold Networks: B-Spline vs. Chebyshev vs. Fourier Models</div>
+      </div>
+      <div class="cv-item">
+        <span class="cv-role">Best Paper Award</span><span class="cv-inst">, International Symposium on Highly-Efficient Accelerators and Reconfigurable Technologies (HEART)</span> <span class="cv-date">(2026)</span>
+        <div class="cv-desc">Ide et al., Hardware Sharing for Area Optimization of Floating-Point ALUs</div>
       </div>
     </section>
 
-    <section id="contact" class="home-section">
-      <div class="container">
+    <section id="publications">
+      <h2>Publications</h2>
 
-        <div class="row">
-          <div class="col-xs-10 col-md-3 section-heading">
-            <h1>Contact</h1>
+      <h3 id="conferences">Conference Papers (Peer Reviewed)</h3>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">Towards Physically Accurate CGRA Mapping Beyond HPWL Estimation</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>, A. Nguyen, and J. Anderson. <em>30th Design, Automation and Test in Europe (DATE)</em>, Dresden, Germany, March 2027 <span class="tag">Accepted</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Comparative FPGA Hardware Design of Kolmogorov&ndash;Arnold Networks: B-Spline vs. Chebyshev vs. Fourier Models</div>
+          <div class="pub-meta">A. Sondhi, A. Xu, R. Pereira, G. Norman, A. Nguyen, <strong>T. Ahmed</strong>, and J. Anderson. <em>International Conference on Field Programmable Technology (FPT)</em>, Honolulu, HI, December 2026</div>
+          <div class="pub-award">🏆 Best Paper Candidate</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">PE-FUSION: Multi-Function Efficient Reconfigurable Processing Elements for CGRAs</div>
+          <div class="pub-meta">Z. Liu, X. Wang, A. Nguyen, <strong>T. Ahmed</strong>, Y. Tamiya, T. Yoshikawa, and J. Anderson. <em>39th IEEE International System-on-Chip Conference (SOCC)</em>, Heidelberg, Germany, September 2026</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Characterizing Self-Speculative Decoding Approaches for Accelerating LLMs</div>
+          <div class="pub-meta">J. Ha, K. Ganeshan, A. Nguyen, <strong>T. Ahmed</strong>, and A. Moshovos. <em>Resource-Adaptive Foundation Model Inference (AdaptFM), Co-located with ICML</em>, pp. 1&ndash;27, Seoul, South Korea, July 2026</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Hardware Sharing for Area Optimization of Floating-Point ALUs</div>
+          <div class="pub-meta">R. Ide, <strong>T. Ahmed</strong>, B. Adhi, S. Kawai, O. Bhilare, and J. Anderson. <em>16th International Symposium on Highly-Efficient Accelerators and Reconfigurable Technologies (HEART)</em>, pp. 77&ndash;85, Heidelberg, Germany, June 2026</div>
+          <div class="pub-award">🏆 Best Paper</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">A Highly Efficient Reinforcement Learning Based DFG Mapping Method on CGRA</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong> and Y. Hara-Azumi. <em>ACM/IEEE Design Automation Conference (DAC)</em>, pp. 1&ndash;6, San Francisco, CA, USA, July 2023</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">A Highly Efficient Layout-Aware FPGA Overlay Accelerator Mapping Method</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong> and J. M. K&uuml;hn. <em>IEEE 14th International Symposium on Embedded Multicore/Many-core System-on-Chip (MCSoC)</em>, pp. 265&ndash;272, Singapore, December 2021</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">MN-Core &ndash; A Highly Efficient and Scalable Approach to Deep Learning</div>
+          <div class="pub-meta">K. Namura, J. M. K&uuml;hn, T. Adachi, H. Imachi, H. Kaneko, T. Kato, G. Watanabe, N. Tanaka, S. Kashihara, H. Miyashita, Y. Tomonaga, R. Okuta, T. Akiba, B. Vogel, S. Kitajo, F. Osawa, K. Takahashi, Y. Takatsukasa, K. Mizumaru, T. Yamauchi, J. Ono, A. Takahashi, <strong>T. Ahmed</strong>, Y. Doi, K. Hiraki, and J. Makino. <em>2021 Symposia on VLSI Technology and Circuits (VLSI)</em>, pp. 1&ndash;2, Kyoto, Japan, June 2021 <span class="tag">Invited Paper</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Reducing Underflow in Mixed Precision Training by Gradient Scaling</div>
+          <div class="pub-meta">R. Zhao, B. Vogel, and <strong>T. Ahmed</strong>. <em>29th International Joint Conference on Artificial Intelligence (IJCAI)</em>, pp. 2922&ndash;2928, Yokohama, Japan, January 2021</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Accuracy-Aware Memory Allocation to Mitigate BRAM Errors for Voltage Underscaling on FPGA Overlay Accelerators</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong> and J. M. K&uuml;hn. <em>28th ACM/SIGDA International Symposium on Field-Programmable Gate Arrays (FPGA)</em>, pp. 324&ndash;333, Monterey, CA, February 2020</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Architectural Approach on Approximate Computing for Media Processing</div>
+          <div class="pub-meta">Y. Hara-Azumi, H. Osawa, and <strong>T. Ahmed</strong>. <em>International Symposium on Nonlinear Theory and Its Applications (NOLTA)</em>, p. 397, Yugawara, Japan, November 2016 <span class="tag">Invited Paper</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Fast and Simple Netlist-Level Fault-Injection Framework on FPGA</div>
+          <div class="pub-meta">K. Zenba, <strong>T. Ahmed</strong>, and Y. Hara-Azumi. <em>IEEE Symposium on Low-Power and High-Speed Chips (COOL CHIPS XIX)</em>, pp. 1&ndash;2, Yokohama, Japan, April 2016</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Design Space Exploration of Flexible Heterogeneous Dual-Core Processor Using MIPS and Extended OISC: A Case Study</div>
+          <div class="pub-meta">N. Sakamoto, <strong>T. Ahmed</strong>, J. Anderson, and Y. Hara-Azumi. <em>First Workshop on Resource Awareness and Application Autotuning in Adaptive Heterogeneous Computing (Co-located with DATE 2016)</em>, pp. 5&ndash;6, Dresden, Germany, March 2016</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Synthesizable-from-C Embedded Processor Based on MIPS-ISA and OISC</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>, N. Sakamoto, J. Anderson, and Y. Hara-Azumi. <em>IEEE/IFIP International Conference on Embedded and Ubiquitous Computing (EUC)</em>, pp. 114&ndash;123, Porto, Portugal, October 2015</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Instruction-Set Extension of Embedded Microprocessor for Timing Speculation</div>
+          <div class="pub-meta">Y. Hara-Azumi, <strong>T. Ahmed</strong>, T. Azumi, and N. D. Dutt. <em>International Conference on Integrated Circuits, Design, and Verification (ICDV)</em>, pp. 67&ndash;72, Ho Chi Minh City, Vietnam, August 2015 <span class="tag">Invited Paper</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Timing Speculation-Aware Instruction Set Extension for Resource-Constrained Embedded Systems</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong> and Y. Hara-Azumi. <em>IEEE International Conference on Application-specific Systems, Architectures and Processors (ASAP)</em>, pp. 30&ndash;34, Toronto, Canada, July 2015</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">A Two-Order Increase in Robustness of Partial Redundancy under Radiation Stress Test by Using SDC Prediction</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>, J. Yao, and Y. Nakashima. <em>European Conference on Radiation and Its Effects on Components and Systems (RADECS)</em>, pp. 1&ndash;8, Oxford, UK, September 2013</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">A Low-Power Time-Interleaved 128-Point FFT for IEEE 802.15.3c Standard</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>. <em>International Conference on Informatics, Electronics &amp; Vision (ICIEV)</em>, pp. 1&ndash;5, Dhaka, Bangladesh, May 2013</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Introducing OVP Awareness to Achieve an Efficient Permanent Defect Locating</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>, J. Yao, and Y. Nakashima. <em>IEEE/ACM Symposium on Nanoscale Architectures (NANOARCH)</em>, pp. 43&ndash;49, Amsterdam, The Netherlands, July 2012</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">A 512-Point Pipelined Feedforward FFT for WPAN Application</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>, M. Garrido, and O. Gustafsson. <em>Asilomar Conference on Signals, Systems, and Computers (ASILOMAR)</em>, pp. 981&ndash;984, Pacific Grove, CA, November 2011</div>
+        </li>
+      </ul>
 
-          </div>
-          <div class="col-xs-10 col-md-9">
+      <h3 id="journals">Journal Articles</h3>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">Hardware/Software Cooperative Design Against Power Side-Channel Attacks on IoT Devices</div>
+          <div class="pub-meta">M. Yang, <strong>T. Ahmed</strong>, S. Inagaki, K. Sakiyama, Ya. Li, and Y. Hara-Azumi. <em>IEEE Internet of Things Journal</em>, Vol. 11, Issue 9, pp. 16758&ndash;16768, May 2024</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Subleq<sub>&ominus;</sub>: An Area-Efficient Two-Instruction-Set Computer</div>
+          <div class="pub-meta">N. Sakamoto, <strong>T. Ahmed</strong>, J. Anderson, and Y. Hara-Azumi. <em>IEEE Embedded Systems Letters</em>, Vol. 9, Issue 2, pp. 33&ndash;36, June 2017</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">A Two-Order Increase in Robustness of Partial Redundancy under a Radiation Stress Test by Using SDC Prediction</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>, J. Yao, and Y. Nakashima. <em>IEEE Transactions on Nuclear Science</em>, Vol. 61, Issue 4, pp. 1567&ndash;1574, August 2014</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Selective Check of Data-Path for Effective Fault Tolerance</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>, J. Yao, Y. Hara-Azumi, S. Yamashita, and Y. Nakashima. <em>IEICE Transactions on Information and Systems</em>, Vol. E96-D, No. 8, pp. 1592&ndash;1601, August 2013</div>
+        </li>
+      </ul>
 
-            <ul class="fa-ul" itemscope>
-
-              <li>
-                <i class="fa-li fa fa-envelope fa-2x" aria-hidden="true"></i>
-                <span id="person-email" itemprop="email"><a href="tanvira@ieee.org">tanvira@ieee.org</a></span>
-              </li>
-
-            </ul>
-
-          </div>
-        </div>
-
-      </div>
+      <h3 id="patents">Patents</h3>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">Neural Network Hardware Accelerator Data Parallelism</div>
+          <div class="pub-meta">N. Nez, O. Khavin, <strong>T. Ahmed</strong>, J. Hutmann, and S. Dasgupta. US20230252275A1</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Optimization Apparatus and Method for Controlling Thereof</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>. US11481618B2</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Data Compression Method, Data Compression Apparatus, Data Decompression Method, Data Decompression Apparatus and Data Storage System</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>. US11387844B2</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Processor with Processing Cores Each Including Arithmetic Unit Array</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>. US11119765B2</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Optimization Apparatus and Method for Controlling Thereof</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>. JP7014963B2</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Method and Apparatus for Training Neural Network</div>
+          <div class="pub-meta">R. Zhao, B. Vogel, and <strong>T. Ahmed</strong>. US Provisional App. 62/925321</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Semiconductor Device and Circuit Layout Method</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong> and K. Namura. JP Patent App. 2020-045750</div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Processor and Control Method for Processor</div>
+          <div class="pub-meta"><strong>T. Ahmed</strong>. JP2020077298A &amp; US20200150958A1</div>
+        </li>
+      </ul>
     </section>
-
-
-
-    <footer class="site-footer">
-      <div class="container">
-        <p class="powered-by">
-
-        &copy; <span id="copyright-year">2026</span> Tanvir Ahmed
-        <script>try{var y=new Date(document.lastModified).getFullYear();if(y>2000)document.getElementById("copyright-year").textContent=y;}catch(e){}</script>
-
-        <span class="pull-right" aria-hidden="true">
-          <a href="#" id="back_to_top">
-            <span class="button_icon">
-              <i class="fa fa-chevron-up fa-2x"></i>
-            </span>
-          </a>
-        </span>
-
-        </p>
-      </div>
-    </footer>
-
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js" integrity="sha512-jGsMH83oKe9asCpkOVkBnUrDDTp8wl+adkB2D+//JtlxO4SrLoJdhbOysIFQJloQFD+C4Fl1rMsQZF76JjV0eQ==" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.2/imagesloaded.pkgd.min.js" integrity="sha512-iHzEu7GbSc705hE2skyH6/AlTpOfBmkx7nUqTLGzPYR+C1tRaItbRlJ7hT/D3YQ9SV0fqLKzp4XY9wKulTBGTw==" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.1/TweenMax.min.js" integrity="sha512-Z5heTz36xTemt1TbtbfXtTq5lMfYnOkXM2/eWcTTiLU01+Sw4ku1i7vScDc8fWhrP2abz9GQzgKH5NGBLoYlAw==" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.1/plugins/ScrollToPlugin.min.js" integrity="sha512-CDeU7pRtkPX6XJtF/gcFWlEwyaX7mcAp5sO3VIu/ylsdR74wEw4wmBpD5yYTrmMAiAboi9thyBUr1vXRPA7t0Q==" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha512-iztkobsvnjKfAtTNdHkGVjAYTrrtlC7mGp/54c40wowO7LhURYl3gVzzcEqGl/qKXQltJ2HwMrdLcNUdo+N/RQ==" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.4/isotope.pkgd.min.js" integrity="sha512-VDBOIlDbuC4VWxGJNmuFRQ0Li0SKkDpmGyuhAG5LTDLd/dJ/S0WMVxriR2Y+CyPL5gzjpN4f/6iqWVBJlht0tQ==" crossorigin="anonymous"></script>
-
-    <script src="./js/hugo-academic.js"></script>
-
-
-
-
-
-    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.9.0/highlight.min.js"></script>
-
-
-
-
-
-    <script>hljs.initHighlightingOnLoad();</script>
-
-
-
-
-    <script type="text/x-mathjax-config">
-      MathJax.Hub.Config({ tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] } });
-    </script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS_CHTML" integrity="sha512-tOav5w1OjvsSJzePRtt2uQPFwBoHt1VZcUq8l8nm5284LEKE9FSJBQryzMBzHxY5P0zRdNqEcpLIRVYFNgu1jw==" crossorigin="anonymous"></script>
-
-
-
-  </body>
+  </main>
+</body>
 </html>
-
